@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Maison Élara — Restaurant gastronomique étoilé à Paris. Cuisine de terroir revisitée par le Chef Éric Masson. 2 étoiles Michelin." />
+  <title>Maison Élara — Restaurant Gastronomique · Paris</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,600&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── Preloader ── -->
+  <div class="preloader" id="preloader">
+    <div class="pl-logo">É</div>
+    <div class="pl-name">Maison Élara</div>
+    <div class="pl-bar-wrap"><div class="pl-bar" id="plBar"></div></div>
+    <p class="pl-sub">Restaurant Gastronomique · Paris</p>
+  </div>
+
+  <!-- ── Scroll progress ── -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- ── Custom cursor ── -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- ── Navigation ── -->
+  <nav class="nav" id="nav">
+    <div class="nav-inner">
+      <a href="#" class="nav-logo">
+        <span class="logo-em">Maison</span>
+        <span class="logo-main">Élara</span>
+      </a>
+      <div class="nav-links" id="navLinks">
+        <a href="#about"       class="nl">À propos</a>
+        <a href="#chef"        class="nl">Le Chef</a>
+        <a href="#menu"        class="nl">La Carte</a>
+        <a href="#galerie"     class="nl">Galerie</a>
+        <a href="#reservation" class="nl">Réservation</a>
+      </div>
+      <a href="#reservation" class="nav-cta">Réserver une table</a>
+      <button class="nav-hamburger" id="navHamburger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── Hero ── -->
+  <section class="hero" id="hero">
+    <div class="hero-bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&h=1080&fit=crop&q=85" alt="Salle gastronomique Maison Élara" loading="eager">
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-inner">
+      <div class="hero-label reveal">
+        <span class="hero-dot"></span>
+        Restaurant Gastronomique &nbsp;·&nbsp; Paris 8e &nbsp;·&nbsp; 2 Étoiles Michelin
+      </div>
+      <h1 class="hero-title reveal">
+        L'Art<br><em>de la Table</em>
+      </h1>
+      <p class="hero-desc reveal">
+        Une cuisine de terroir revisitée, des émotions à chaque bouchée.<br>
+        Bienvenue dans l'univers du Chef Éric Masson.
+      </p>
+      <div class="hero-ctas reveal">
+        <a href="#reservation" class="btn-gold">Réserver une table</a>
+        <a href="#menu" class="btn-outline">Découvrir la carte</a>
+      </div>
+    </div>
+    <div class="hero-scroll">
+      <div class="hs-line"></div>
+      <span>Découvrir</span>
+    </div>
+  </section>
+
+  <!-- ── About ── -->
+  <section class="about-section" id="about">
+    <div class="section-container">
+      <div class="about-grid">
+
+        <div class="about-content">
+          <div class="section-label reveal">Notre histoire</div>
+          <h2 class="section-heading reveal">Une table d'exception<br>depuis 2012</h2>
+          <p class="about-text reveal">
+            Nichée au cœur du 8e arrondissement de Paris, Maison Élara est née d'une vision : celle d'une gastronomie vivante, généreuse, ancrée dans le terroir français mais ouverte sur le monde.
+          </p>
+          <p class="about-text reveal" style="--delay:.1s">
+            Ici, chaque assiette est une œuvre. Chaque service, une mise en scène. Le Chef Éric Masson et son équipe de passionnés vous accueillent dans un écrin de pierre et de lumière dorée.
+          </p>
+          <div class="about-awards reveal" style="--delay:.2s">
+            <div class="award-item">
+              <div class="award-icon">⭐</div>
+              <div>
+                <strong>2 Étoiles Michelin</strong>
+                <span>depuis 2018</span>
+              </div>
+            </div>
+            <div class="award-item">
+              <div class="award-icon">🏆</div>
+              <div>
+                <strong>Toque Gault&amp;Millau</strong>
+                <span>18/20 — 2024</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-visual reveal" style="--delay:.15s">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=700&h=860&fit=crop&q=80" alt="Salle gastronomique Maison Élara" class="about-img" loading="lazy">
+          <div class="about-badge">
+            <span>🥂</span>
+            <div>
+              <strong>Ouvert depuis</strong>
+              <span>2012</span>
+            </div>
+          </div>
+          <div class="about-deco"></div>
+        </div>
+
+      </div>
+
+      <!-- Stats -->
+      <div class="stats-band reveal" style="--delay:.25s">
+        <div class="stat-item">
+          <span class="stat-num" data-target="12">0</span>
+          <span class="stat-suffix"> ans</span>
+          <p>d'excellence culinaire</p>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="2">0</span>
+          <p>Étoiles Michelin</p>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="50">0</span>
+          <p>Couverts par service</p>
+        </div>
+        <div class="stat-sep"></div>
+        <div class="stat-item">
+          <span class="stat-num" data-target="98">0</span>
+          <span class="stat-suffix">%</span>
+          <p>de clients ravis</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Chef ── -->
+  <section class="chef-section" id="chef">
+    <div class="section-container">
+      <div class="chef-grid">
+
+        <div class="chef-visual reveal">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=780&fit=crop&q=80" alt="Chef Éric Masson" class="chef-img" loading="lazy">
+          <div class="chef-deco"></div>
+          <div class="chef-badge">
+            <strong>MOF</strong>
+            <span>2014</span>
+          </div>
+        </div>
+
+        <div class="chef-content">
+          <div class="section-label reveal">Le Chef</div>
+          <h2 class="section-heading reveal">Éric Masson</h2>
+          <p class="chef-subtitle reveal">Meilleur Ouvrier de France &nbsp;·&nbsp; Étoilé depuis 2016</p>
+          <p class="chef-text reveal">
+            Formé auprès des plus grands — Bocuse, Robuchon, Ducasse — Éric Masson a forgé sa vision culinaire dans les cuisines du monde entier avant de poser ses valises à Paris pour y créer Maison Élara.
+          </p>
+          <p class="chef-text reveal" style="--delay:.1s">
+            Sa cuisine célèbre le produit dans toute sa vérité. Légumes oubliés, viandes maturées, herbes sauvages, poissons de ligne : chaque ingrédient est sélectionné avec une exigence absolue auprès de producteurs partenaires passionnés.
+          </p>
+          <div class="chef-recos reveal" style="--delay:.2s">
+            <div class="reco-pill">🥇 MOF 2014</div>
+            <div class="reco-pill">⭐ 2 Étoiles Michelin</div>
+            <div class="reco-pill">📖 3 Livres publiés</div>
+            <div class="reco-pill">🌍 Formation internationale</div>
+          </div>
+          <div class="chef-signature reveal" style="--delay:.3s">
+            <svg viewBox="0 0 220 55" xmlns="http://www.w3.org/2000/svg" class="sig-svg">
+              <path d="M8 42 C30 8 55 50 90 28 C125 6 145 46 185 22 C195 16 205 20 212 18" fill="none" stroke="#c9a96e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M15 48 C50 44 90 46 130 44 C155 43 175 45 210 42" fill="none" stroke="#c9a96e" stroke-width=".8" stroke-linecap="round" opacity=".5"/>
+            </svg>
+            <span class="sig-name">Éric Masson</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Menu ── -->
+  <section class="menu-section" id="menu">
+    <div class="section-container">
+      <div class="section-label reveal" style="text-align:center">La Carte</div>
+      <h2 class="section-heading reveal" style="text-align:center">Notre sélection</h2>
+
+      <div class="menu-filter reveal">
+        <button class="mf-btn active" data-cat="entrees">Entrées</button>
+        <button class="mf-btn" data-cat="plats">Plats</button>
+        <button class="mf-btn" data-cat="desserts">Desserts</button>
+        <button class="mf-btn" data-cat="vins">Vins &amp; Accords</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+
+        <!-- Entrées (défaut visible) -->
+        <div class="menu-card reveal" data-cat="entrees" style="--delay:.0s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1476124369491-e7adec5cce45?w=500&h=320&fit=crop&q=80" alt="Huître Gillardeau" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Huître Gillardeau n°2</h3>
+              <span class="menu-price">28 €</span>
+            </div>
+            <p>Granité champagne, caviar Osciètre, émulsion iodée à la fleur de sel de Guérande</p>
+            <span class="menu-tag">Signature</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-cat="entrees" style="--delay:.1s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=500&h=320&fit=crop&q=80" alt="Carpaccio de Saint-Jacques" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Carpaccio de Saint-Jacques</h3>
+              <span class="menu-price">36 €</span>
+            </div>
+            <p>Truffe noire Périgord, huile de noisette, fleur de sel, ciboulette ciselée</p>
+            <span class="menu-tag menu-tag-season">Saison</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-cat="entrees" style="--delay:.2s">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=500&h=320&fit=crop&q=80" alt="Foie gras de canard" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Foie Gras de Canard mi-cuit</h3>
+              <span class="menu-price">32 €</span>
+            </div>
+            <p>Gelée de Sauternes, brioche maison toastée, confiture de figues de Provence</p>
+          </div>
+        </div>
+
+        <!-- Plats (masqués par défaut) -->
+        <div class="menu-card reveal" data-cat="plats" style="--delay:.0s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=500&h=320&fit=crop&q=80" alt="Filet de bœuf Wagyu" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Filet de Bœuf Wagyu A5</h3>
+              <span class="menu-price">68 €</span>
+            </div>
+            <p>Jus corsé au Porto, légumes confits au thym, purée de pommes de terre truffée</p>
+            <span class="menu-tag">Signature</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-cat="plats" style="--delay:.1s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=500&h=320&fit=crop&q=80" alt="Sole de ligne meunière" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Sole de Ligne Meunière</h3>
+              <span class="menu-price">54 €</span>
+            </div>
+            <p>Beurre noisette citronné, câpres de Pantelleria, persil plat, amandes effilées</p>
+            <span class="menu-tag menu-tag-season">Saison</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-cat="plats" style="--delay:.2s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1476224203421-9ac39bcb3327?w=500&h=320&fit=crop&q=80" alt="Risotto aux morilles" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Risotto Carnaroli</h3>
+              <span class="menu-price">48 €</span>
+            </div>
+            <p>Morilles fraîches des Alpes, parmesan affiné 36 mois, huile de truffe blanche d'Alba</p>
+          </div>
+        </div>
+
+        <!-- Desserts (masqués par défaut) -->
+        <div class="menu-card reveal" data-cat="desserts" style="--delay:.0s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1488477304112-4944851de03d?w=500&h=320&fit=crop&q=80" alt="Soufflé Grand Marnier" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Soufflé au Grand Marnier</h3>
+              <span class="menu-price">22 €</span>
+            </div>
+            <p>Glace vanille Bourbon de Madagascar, zestes d'orange confits, coulis d'agrumes</p>
+            <span class="menu-tag">Signature</span>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-cat="desserts" style="--delay:.1s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1565958011703-44f9829ba187?w=500&h=320&fit=crop&q=80" alt="Tarte Tatin revisitée" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Tarte Tatin Revisitée</h3>
+              <span class="menu-price">18 €</span>
+            </div>
+            <p>Pommes Granny caramélisées, crème fraîche épaisse de Normandie, caramel beurre salé</p>
+          </div>
+        </div>
+
+        <div class="menu-card reveal" data-cat="desserts" style="--delay:.2s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1452195100486-9cc805987862?w=500&h=320&fit=crop&q=80" alt="Plateau de fromages affinés" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Sélection de Fromages</h3>
+              <span class="menu-price">24 €</span>
+            </div>
+            <p>Plateau de 5 fromages affinés, pain aux noix maison, confiture de cerises noires</p>
+          </div>
+        </div>
+
+        <!-- Vins (masqués par défaut) -->
+        <div class="menu-card menu-card-wine reveal" data-cat="vins" style="--delay:.0s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?w=500&h=320&fit=crop&q=80" alt="Cave à vin" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Château Pétrus 2015</h3>
+              <span class="menu-price">890 € / btl</span>
+            </div>
+            <p>Pomerol · Bordeaux — Merlot 95%, robe grenat profonde, notes de fruits noirs et de truffe</p>
+            <span class="menu-tag">Grand Cru</span>
+          </div>
+        </div>
+
+        <div class="menu-card menu-card-wine reveal" data-cat="vins" style="--delay:.1s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1584916201218-f4242ceb4809?w=500&h=320&fit=crop&q=80" alt="Vin blanc Bourgogne" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Montrachet Grand Cru</h3>
+              <span class="menu-price">480 € / btl</span>
+            </div>
+            <p>Domaine Leflaive · Bourgogne — Chardonnay d'une minéralité absolue et d'une complexité rare</p>
+            <span class="menu-tag">Grand Cru</span>
+          </div>
+        </div>
+
+        <div class="menu-card menu-card-wine reveal" data-cat="vins" style="--delay:.2s;display:none;opacity:0">
+          <div class="menu-card-img">
+            <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=500&h=320&fit=crop&q=80" alt="Champagne Dom Pérignon" loading="lazy">
+          </div>
+          <div class="menu-card-body">
+            <div class="menu-card-top">
+              <h3>Dom Pérignon 2012</h3>
+              <span class="menu-price">320 € / btl</span>
+            </div>
+            <p>Maison Moët &amp; Chandon — Bulles fines persistantes, notes de miel et d'amande grillée</p>
+            <span class="menu-tag">Prestige</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Galerie ── -->
+  <section class="galerie-section" id="galerie">
+    <div class="section-container">
+      <div class="section-label reveal" style="text-align:center">Galerie</div>
+      <h2 class="section-heading reveal" style="text-align:center">L'univers Élara</h2>
+      <div class="galerie-grid">
+
+        <div class="galerie-item gi-tall reveal" style="--delay:.0s"
+             data-src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1400&h=1800&fit=crop&q=85"
+             data-caption="La salle principale — Maison Élara, Paris 8e">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&h=800&fit=crop&q=80" alt="Salle principale Maison Élara" loading="lazy">
+          <div class="gi-overlay"><div class="gi-plus">+</div></div>
+        </div>
+
+        <div class="galerie-item reveal" style="--delay:.1s"
+             data-src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=1400&h=900&fit=crop&q=85"
+             data-caption="Ambiance tamisée du soir — lumières dorées">
+          <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600&h=380&fit=crop&q=80" alt="Ambiance soir" loading="lazy">
+          <div class="gi-overlay"><div class="gi-plus">+</div></div>
+        </div>
+
+        <div class="galerie-item reveal" style="--delay:.15s"
+             data-src="https://images.unsplash.com/photo-1476124369491-e7adec5cce45?w=1400&h=900&fit=crop&q=85"
+             data-caption="Mise en bouche — Création du Chef Éric Masson">
+          <img src="https://images.unsplash.com/photo-1476124369491-e7adec5cce45?w=600&h=380&fit=crop&q=80" alt="Mise en bouche" loading="lazy">
+          <div class="gi-overlay"><div class="gi-plus">+</div></div>
+        </div>
+
+        <div class="galerie-item reveal" style="--delay:.2s"
+             data-src="https://images.unsplash.com/photo-1544025162-d76694265947?w=1400&h=900&fit=crop&q=85"
+             data-caption="Filet de Bœuf Wagyu A5 — plat signature">
+          <img src="https://images.unsplash.com/photo-1544025162-d76694265947?w=600&h=380&fit=crop&q=80" alt="Filet de Bœuf Wagyu" loading="lazy">
+          <div class="gi-overlay"><div class="gi-plus">+</div></div>
+        </div>
+
+        <div class="galerie-item reveal" style="--delay:.25s"
+             data-src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=1400&h=900&fit=crop&q=85"
+             data-caption="Le Chef Éric Masson en cuisine — passion et précision">
+          <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=380&fit=crop&q=80" alt="Chef Éric Masson en cuisine" loading="lazy">
+          <div class="gi-overlay"><div class="gi-plus">+</div></div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Témoignages ── -->
+  <section class="testi-section">
+    <div class="section-container">
+      <div class="section-label reveal" style="text-align:center">Avis clients</div>
+      <h2 class="section-heading reveal" style="text-align:center">Ce qu'ils en pensent</h2>
+      <div class="testi-grid">
+
+        <div class="testi-card reveal" style="--delay:.0s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Une expérience gastronomique qui transcende la simple table. Le soufflé au Grand Marnier et la salle feutrée resteront un souvenir impérissable. Nous reviendrons."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1573497019940-1c28c88b4f3e?w=80&h=80&fit=crop&q=80" alt="Sophie Marceau" loading="lazy" class="testi-av">
+            <div>
+              <strong>Sophie Marceau</strong>
+              <span>Paris · Dîner d'anniversaire</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" style="--delay:.12s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Le Wagyu A5 était à la hauteur de sa réputation — fondant, persillé à la perfection. Le service, d'une discrétion et d'une précision remarquables. Vraiment 2 étoiles mérités."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=80&h=80&fit=crop&q=80" alt="Laurent Dubois" loading="lazy" class="testi-av">
+            <div>
+              <strong>Laurent Dubois</strong>
+              <span>Lyon · Repas d'affaires</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testi-card reveal" style="--delay:.24s">
+          <div class="testi-stars">★★★★★</div>
+          <p class="testi-text">"Chef Masson a su nous surprendre à chaque plat. La sole meunière semblait banale sur la carte, elle était extraordinaire dans l'assiette. Un artiste véritable."</p>
+          <div class="testi-author">
+            <img src="https://images.unsplash.com/photo-1551836022-4c4c79ecde51?w=80&h=80&fit=crop&q=80" alt="Isabelle Fontaine" loading="lazy" class="testi-av">
+            <div>
+              <strong>Isabelle Fontaine</strong>
+              <span>Bordeaux · Week-end gastronomique</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Réservation ── -->
+  <section class="resa-section" id="reservation">
+    <div class="resa-bg">
+      <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=1920&h=960&fit=crop&q=70" alt="" aria-hidden="true" loading="lazy">
+    </div>
+    <div class="resa-overlay"></div>
+    <div class="section-container resa-inner">
+
+      <div class="resa-text reveal">
+        <div class="section-label" style="color:rgba(201,169,110,.75)">Réservation</div>
+        <h2 class="section-heading" style="color:var(--text)">Réservez votre table</h2>
+        <p class="resa-desc">
+          Notre équipe confirme chaque réservation sous 2 heures.<br>
+          Pour les groupes de plus de 8 personnes, appelez-nous directement.
+        </p>
+        <div class="resa-infos">
+          <div class="resa-info-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.63 12.3 19.79 19.79 0 0 1 1.56 3.67 2 2 0 0 1 3.53 1.5h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 5.82 5.82l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+            <span>+33 1 42 34 56 78</span>
+          </div>
+          <div class="resa-info-item">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            <span>contact@maison-elara.fr</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="resa-form-wrap reveal" style="--delay:.15s">
+        <form class="resa-form" id="resaForm" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rPrenom">Prénom *</label>
+              <input type="text" id="rPrenom" placeholder="Sophie" required />
+            </div>
+            <div class="form-group">
+              <label for="rNom">Nom *</label>
+              <input type="text" id="rNom" placeholder="Marceau" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rEmail">Email *</label>
+              <input type="email" id="rEmail" placeholder="sophie@email.fr" required />
+            </div>
+            <div class="form-group">
+              <label for="rTel">Téléphone *</label>
+              <input type="tel" id="rTel" placeholder="+33 6 12 34 56 78" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rDate">Date souhaitée *</label>
+              <input type="date" id="rDate" required />
+            </div>
+            <div class="form-group">
+              <label for="rHeure">Service *</label>
+              <select id="rHeure" required>
+                <option value="">Choisir un service...</option>
+                <option>Déjeuner — 12h30</option>
+                <option>Déjeuner — 13h00</option>
+                <option>Dîner — 19h30</option>
+                <option>Dîner — 20h00</option>
+                <option>Dîner — 20h30</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="rCouverts">Nombre de couverts *</label>
+              <select id="rCouverts" required>
+                <option value="">Couverts...</option>
+                <option>1 personne</option>
+                <option>2 personnes</option>
+                <option>3 personnes</option>
+                <option>4 personnes</option>
+                <option>5 personnes</option>
+                <option>6 personnes</option>
+                <option>7 personnes</option>
+                <option>8 personnes</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="rOccasion">Occasion particulière</label>
+              <select id="rOccasion">
+                <option value="">— Aucune —</option>
+                <option>Anniversaire</option>
+                <option>Dîner romantique</option>
+                <option>Repas d'affaires</option>
+                <option>Fête de famille</option>
+                <option>Demande en mariage</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="rMessage">Demandes particulières</label>
+            <textarea id="rMessage" rows="3" placeholder="Allergies, régimes, table en terrasse, bouquet de fleurs, bouteille en cave..."></textarea>
+          </div>
+          <button type="submit" class="btn-submit-resa" id="resaBtn">
+            Confirmer la réservation
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
+          </button>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── Contact ── -->
+  <section class="contact-section" id="contact">
+    <div class="section-container">
+      <div class="contact-grid">
+
+        <div class="contact-block reveal">
+          <div class="cb-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Adresse</h3>
+          <address>
+            12, Rue du Faubourg Saint-Honoré<br>
+            75008 Paris, France
+          </address>
+          <a href="#" class="cb-link">Voir sur Google Maps →</a>
+        </div>
+
+        <div class="contact-block reveal" style="--delay:.1s">
+          <div class="cb-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          </div>
+          <h3>Horaires d'ouverture</h3>
+          <div class="horaires">
+            <div class="horaire-row">
+              <span>Mardi — Samedi</span>
+              <span>12h00 — 14h00</span>
+            </div>
+            <div class="horaire-row">
+              <span>Mardi — Samedi</span>
+              <span>19h00 — 22h00</span>
+            </div>
+            <div class="horaire-row closed">
+              <span>Dimanche &amp; Lundi</span>
+              <span>Fermé</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-block reveal" style="--delay:.2s">
+          <div class="cb-icon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.63 12.3 19.79 19.79 0 0 1 1.56 3.67 2 2 0 0 1 3.53 1.5h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.09 9.91a16 16 0 0 0 5.82 5.82l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 21 16.92z"/></svg>
+          </div>
+          <h3>Nous contacter</h3>
+          <p><a href="tel:+33142345678" class="cb-link">+33 1 42 34 56 78</a></p>
+          <p style="margin-top:6px"><a href="mailto:contact@maison-elara.fr" class="cb-link">contact@maison-elara.fr</a></p>
+          <div class="cb-avail">
+            <span class="avail-dot"></span>
+            Réservations ouvertes
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <div class="section-container footer-inner">
+      <div class="footer-left">
+        <div class="footer-logo">
+          <span class="logo-em">Maison</span>
+          <span class="logo-main">Élara</span>
+        </div>
+        <p>Une table d'exception au cœur de Paris.<br>2 Étoiles Michelin · Ouvert depuis 2012.</p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Instagram" class="fsocial">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+          </a>
+          <a href="#" aria-label="Facebook" class="fsocial">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="#" aria-label="TripAdvisor" class="fsocial">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="12" r="3"/><path d="M12 6a6 6 0 0 0-6 6M12 6a6 6 0 0 1 6 6"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <strong>Restaurant</strong>
+          <a href="#about">Notre histoire</a>
+          <a href="#chef">Le Chef</a>
+          <a href="#galerie">Galerie</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-col">
+          <strong>La Carte</strong>
+          <a href="#menu">Entrées</a>
+          <a href="#menu">Plats</a>
+          <a href="#menu">Desserts</a>
+          <a href="#menu">Vins</a>
+        </div>
+        <div class="footer-col">
+          <strong>Légal</strong>
+          <a href="#">Mentions légales</a>
+          <a href="#">Confidentialité</a>
+          <a href="#">Accessibilité</a>
+          <a href="#">Cookies</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="section-container footer-bottom-inner">
+        <p>© 2026 Maison Élara · Tous droits réservés.</p>
+        <div class="footer-awards">
+          <span>⭐⭐ Michelin</span>
+          <span class="sep">·</span>
+          <span>18/20 Gault&amp;Millau</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ── Back to top ── -->
+  <button class="back-top" id="backTop" aria-label="Retour en haut">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ── Lightbox ── -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Galerie photo">
+    <button class="lb-close" id="lbClose" aria-label="Fermer la galerie">✕</button>
+    <button class="lb-prev"  id="lbPrev"  aria-label="Photo précédente">&#8249;</button>
+    <button class="lb-next"  id="lbNext"  aria-label="Photo suivante">&#8250;</button>
+    <div class="lb-content">
+      <img class="lb-img" id="lbImg" src="" alt="">
+      <p class="lb-caption" id="lbCaption"></p>
+    </div>
+    <div class="lb-counter" id="lbCounter"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
